@@ -11,8 +11,7 @@
     <link rel="canonical" href="https://stringparser.github.io/" />
     <link rel="icon" href="/logo.png" />
     <link rel="apple-touch-icon" href="/logo.png" />
-    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0e0f0d" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://stringparser.github.io/" />
     <meta property="og:title" content="Javier Carrillo Milla" />
@@ -22,104 +21,85 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap"
     />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
     <main>
-      <header>
-        <img src="/logo.png" alt="" width="40" height="40" class="logo" />
-        <h1>Javier Carrillo Milla</h1>
-        <p class="role">Freelance Software Engineer · Granada, Spain · Remote</p>
-      </header>
+      <h1>Javier Carrillo Milla<span class="cursor" aria-hidden="true"></span></h1>
+      <p class="role">freelance software engineer · granada, spain · remote</p>
 
-      <section class="intro">
-        <p>
-          I've spent 10+ years building web and mobile products in TypeScript,
-          from early-stage startups to Zalando. I work across the stack:
-          Node.js and PostgreSQL on the backend, React and React Native on the
-          frontend.
-        </p>
-        <p>
-          Most recently I built the OpenAI Ads integration at
-          <a href="https://www.smartly.io/">Smartly</a>. I studied Physics,
-          and I like simple solutions to complex systems.
-        </p>
-      </section>
+      <h2>whoami</h2>
+      <p>
+        10+ years building web and mobile products in TypeScript, from
+        early-stage startups to Zalando. Node.js and PostgreSQL on the backend,
+        React and React Native on the frontend. Most recently I built the
+        OpenAI Ads integration at Smartly.
+      </p>
 
-      <nav class="links" aria-label="Contact">
-        <a href="mailto:stringparser@gmail.com">Email</a>
-        <a href="https://github.com/stringparser">GitHub</a>
-        <a href="https://linkedin.com/in/stringparser">LinkedIn</a>
-        <a href="https://github.com/stringparser/cv/raw/main/dist/cv.pdf">CV (PDF)</a>
-      </nav>
+      <h2>ls ./contact</h2>
+      <ul class="links">
+        <li><a href="mailto:stringparser@gmail.com">email</a></li>
+        <li><a href="https://github.com/stringparser">github</a></li>
+        <li><a href="https://linkedin.com/in/stringparser">linkedin</a></li>
+        <li><a href="https://github.com/stringparser/cv/raw/main/dist/cv.pdf">cv.pdf</a></li>
+      </ul>
 
-      <section>
-        <h2>Work</h2>
-        <ol class="work">
-          <li>
-            <span class="when">2026</span>
-            <div>
-              <h3><a href="https://www.smartly.io/">Smartly</a> <span>via Sevendos</span></h3>
-              <p>OpenAI Ads integration for an advertising automation platform. Node.js, React, PostgreSQL, Kafka.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2025–26</span>
-            <div>
-              <h3><a href="https://www.certinia.com/">Certinia</a></h3>
-              <p>Features, email notifications and test automation for Salesforce-native business software.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2025</span>
-            <div>
-              <h3><a href="https://www.capi.now">CAPI AI</a> <span>at Celtiberian</span></h3>
-              <p>Took an AI social media app to its public release. React Native, Next.js, Node.js.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2022–25</span>
-            <div>
-              <h3><a href="https://www.lampenwelt.de/">Lampenwelt</a> <span>at WTL</span></h3>
-              <p>Internal and marketplace services for an online lighting retailer. GCP, AWS, Kafka, Node.js.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2021</span>
-            <div>
-              <h3><a href="https://railslove.com/">Railslove</a></h3>
-              <p>React Native and Next.js apps: getquin, recover, Meine Checkins and Fortuna Köln.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2017–18</span>
-            <div>
-              <h3><a href="https://www.zalando.com">Zalando</a> <span>MOVMNT</span></h3>
-              <p>Payment methods and a merchant app. Scala, React, TypeScript.</p>
-            </div>
-          </li>
-        </ol>
-        <p class="earlier">
-          Earlier: Sitejet, Home HT, mello, Fit Analytics and NGA HR.
-          The full story is in my
-          <a href="https://github.com/stringparser/cv/raw/main/dist/cv.pdf">CV</a>.
-        </p>
-      </section>
+      <h2>git log --work</h2>
+      <ol class="work">
+        <li>
+          <span class="when">2026</span>
+          <div>
+            <strong>Smartly</strong> <span class="via">via Sevendos</span>
+            <p>OpenAI Ads integration. Node.js, React, PostgreSQL, Kafka.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2025–26</span>
+          <div>
+            <strong>Certinia</strong>
+            <p>Features, email notifications and test automation.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2025</span>
+          <div>
+            <strong>CAPI AI</strong> <span class="via">at Celtiberian</span>
+            <p>AI social media app to public release. React Native, Next.js.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2022–25</span>
+          <div>
+            <strong>Lampenwelt</strong> <span class="via">at WTL</span>
+            <p>Internal and marketplace services. GCP, AWS, Kafka, Node.js.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2021</span>
+          <div>
+            <strong>Railslove</strong>
+            <p>getquin, recover, Meine Checkins and Fortuna Köln apps.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2017–18</span>
+          <div>
+            <strong>Zalando</strong> <span class="via">MOVMNT</span>
+            <p>Payment methods and a merchant app. Scala, React.</p>
+          </div>
+        </li>
+      </ol>
 
-      <section>
-        <h2>About</h2>
-        <p>
-          I'm from a tiny town in Jaén and studied Physics in Granada and
-          Munich. Before code I studied piano, and I've sung and written songs
-          for three bands in Granada. I speak Spanish, English and German.
-        </p>
-      </section>
+      <h2>cat about.txt</h2>
+      <p>
+        From a tiny town in Jaén. Studied Physics in Granada and Munich, and
+        piano before that. Sang and wrote songs for three bands in Granada.
+        Speaks Spanish, English and German.
+      </p>
 
-      <footer>
-        <p>© 2026 Javier Carrillo Milla</p>
-      </footer>
+      <footer>© 2026 Javier Carrillo Milla</footer>
     </main>
   </body>
 </html>
