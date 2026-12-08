@@ -146,6 +146,19 @@ p + p {
   color: var(--muted);
 }
 
+.work a {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--muted);
+  text-underline-offset: 0.25em;
+}
+
+.work a:hover {
+  color: var(--bg);
+  background: var(--accent);
+  text-decoration: none;
+}
+
 footer {
   margin-top: 4rem;
   color: var(--muted);
